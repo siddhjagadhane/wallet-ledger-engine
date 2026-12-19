@@ -6,4 +6,6 @@ import java.util.List;
 
 public interface LedgerEntryRepository extends JpaRepository<LedgerEntry, Long> {
     List<LedgerEntry> findByWalletIdOrderByCreatedAtDesc(Long walletId);
+    boolean existsByReferenceId(String referenceId);
+
 }

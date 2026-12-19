@@ -10,8 +10,8 @@ public record LedgerEntryResponse(
         Long walletId,
         String referenceId,
         EntryType entryType,
-        BigDecimal amount,
         BigDecimal balanceAfter,
+        BigDecimal amount,
         LocalDateTime createdAt
 ) {
 }
